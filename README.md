@@ -66,6 +66,23 @@ Our broader vision is to create sustainable value and opportunity, with a long-t
 | `docs/TCOIN_PROJECT_STATUS.md` | Project status, history, and decisions |
 | `docs/TCOIN_ONCHAIN_RECORD.md` | Verified on-chain data |
 | `docs/TCOIN_ARCHITECTURE.md` | Technical architecture and project separation |
+| `docs/RESERVE_GOVERNANCE.md` | Protected company reserve governance statement |
+
+## Protected Company Reserve — 40%
+
+SIEMEECHANG LLC has formally designated 400,000,000 TCOIN (40% of the fixed maximum supply) as a protected company reserve under its internal Reserve Governance Policy and Sole Member Resolution SMC-2026-001, adopted November 23, 2026.
+
+The protected reserve is excluded from ordinary trading, routine liquidity funding, and routine business expenses. Exceptional use requires formal written company approval and documented justification.
+
+The reserve is currently protected through internal company governance. It has not yet been segregated into a dedicated reserve wallet or subjected to an on-chain lock. The governance designation does not constitute a blockchain-enforced restriction or guarantee against future authorized policy amendments.
+
+See [`docs/RESERVE_GOVERNANCE.md`](docs/RESERVE_GOVERNANCE.md) for the full governance statement and allocation structure.
+
+**Official website:** https://siemeechangtcoin.com
+
+**Official blockchain record:** https://explorer.solana.com/address/FXupYntPGnMfBo8icCpAmBPnoVCpH6MiPLJLTF36ABQ7
+
+---
 
 ---
 
