@@ -39,11 +39,47 @@ Official TCOIN information: https://siemeechang.com/en/tcoin
 
 ## Project History
 
-TheTeamCoin Devnet project represents the original development history.
+## Our History. Our Official Token.
 
-SIEMEECHANG TCOIN Mainnet represents the current token deployment.
+### January 31, 2025 — Where It All Began
 
-Historical Devnet records must remain distinguishable from the current Mainnet token.
+The founder's independent blockchain journey began with the creation of TeamCOIN (TCOIN) on Solana Mainnet through Pump.fun.
+
+The original initiative was built around a simple belief: **Together Each Achieves More.**
+
+This early project marked the beginning of a journey of learning, experimentation, and exploration of blockchain technology.
+
+[Historical TeamCOIN Creation Transaction](https://solscan.io/tx/q3L7zZEKK9nwvJ5rYV6c6ksMMr4L9LmZoRxHgja2sFvfgbx6Swhd7kwgtMMVGajtkku76TF6fXcn8u344MDt1Gb)
+
+### August 8, 2026 — A New Chapter
+
+SIEMEECHANG LLC was established in Wyoming, United States, bringing together a broader vision of business, technology, community, and humanitarian responsibility.
+
+### September 26, 2026 — Technical Development
+
+TheTeamCoin Devnet project established a dedicated environment for technical development, experimentation, and blockchain testing.
+
+Historical Devnet records remain preserved and distinguishable from all Mainnet deployments.
+
+### November 5, 2026 — Official SIEMEECHANG TCOIN
+
+Building upon earlier blockchain experience, SIEMEECHANG LLC created SIEMEECHANG TCOIN as a new and separate digital asset on Solana Mainnet.
+
+The current project represents a structured approach to responsible governance, security, transparency, and the exploration of real-world utility.
+
+### One Official Company Token
+
+The original TeamCOIN and historical Devnet project remain part of the founder's development journey.
+
+Neither represents the current official SIEMEECHANG TCOIN asset. There is no migration, conversion, or redemption arrangement between these tokens.
+
+The only official SIEMEECHANG TCOIN mint address is:
+
+`FXupYntPGnMfBo8icCpAmBPnoVCpH6MiPLJLTF36ABQ7`
+
+**From an idea to a purpose. From experience to responsibility.**
+
+**WE CHOOSE THE ROAD TOGETHER.**
 
 ## Project Vision
 
