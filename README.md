@@ -15,7 +15,7 @@ The project is associated with the official SIEMEECHANG websites:
 - Main company website: https://siemeechang.com
 - Dedicated TCOIN domain: https://siemeechangtcoin.com
 
-Official TCOIN information: https://siemeechang.com/en/tcoin
+Official TCOIN information: https://siemeechang.com/tcoin
 
 ## Current Mainnet Token
 
