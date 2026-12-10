@@ -142,7 +142,7 @@ See [`docs/RESERVE_GOVERNANCE.md`](docs/RESERVE_GOVERNANCE.md) for the full gove
 
 - **Company Website:** https://siemeechang.com
 - **Official TCOIN Website:** https://siemeechangtcoin.com
-- **Official TCOIN Information:** https://siemeechang.com/en/tcoin
+- **Official TCOIN Information:** https://siemeechang.com/tcoin
 - **Official Blockchain Record:** https://explorer.solana.com/address/FXupYntPGnMfBo8icCpAmBPnoVCpH6MiPLJLTF36ABQ7
 - **Official GitHub Repository:** https://github.com/siemeechang-tcoin/siemeechang-tcoin
 
