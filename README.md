@@ -1,3 +1,4 @@
+
 # SIEMEECHANG TCOIN — Official Project Repository
 
 > **SIEMEECHANG TCOIN is a Solana Mainnet token created by SIEMEECHANG LLC.**
@@ -77,6 +78,16 @@ Building upon earlier blockchain experience, SIEMEECHANG LLC created SIEMEECHANG
 
 The current project represents a structured approach to responsible governance, security, transparency, and the exploration of real-world utility.
 
+### December 10, 2026 — Protected Company Reserve Established
+
+SIEMEECHANG LLC successfully completed the funding of its dedicated protected company reserve on Solana Mainnet.
+
+A total of 400,000,000 TCOIN, representing 40% of the fixed token supply, was transferred into the SIEMEECHANG PROTECTED RESERVE multisig vault using Squads.
+
+Both funding transactions were finalized on Solana, and the full reserve balance was confirmed in the Squads treasury.
+
+This milestone represents the implementation of the company's protected reserve governance strategy, combining documented corporate policies with on-chain multisig custody and transaction approval controls.
+
 ### One Official Company Token
 
 The original TeamCOIN and historical Devnet project remain part of the founder's development journey.
@@ -130,11 +141,103 @@ This humanitarian mission does not constitute a promise of token returns, automa
 
 SIEMEECHANG LLC has formally designated 400,000,000 TCOIN (40% of the fixed maximum supply) as a protected company reserve under its internal Reserve Governance Policy and Sole Member Resolution SMC-2026-001, adopted November 23, 2026.
 
+### December 10, 2026 — Protected Reserve Funding Completed
+
+The designated 400,000,000 TCOIN has been successfully transferred into the dedicated SIEMEECHANG PROTECTED RESERVE multisig vault on Solana Mainnet using Squads.
+
+Both funding transactions were successfully finalized on Solana, and the full reserve balance was confirmed in the Squads treasury.
+
+### Token Allocation and Reserve Configuration
+
+| Item | Details |
+|------|---------|
+| Total Fixed Supply | 1,000,000,000 TCOIN |
+| Protected Company Reserve | 400,000,000 TCOIN (40%) |
+| Corporate Operating Allocation | 600,000,000 TCOIN (60%) |
+| Reserve Custody | Squads Multisig |
+| Multisig Members | 3 |
+| Approval Threshold | 2 of 3 |
+| Configured Transaction Timelock | 72 hours |
+| Funding Date | December 10, 2026 |
+| Funding Status | Completed and Confirmed |
+| Blockchain Network | Solana Mainnet |
+
+The corporate operating allocation represents the remaining 60% of the fixed supply. It does not represent an authorized public trading allocation or circulating supply.
+
+### Public Reserve Vault Address
+
+**SIEMEECHANG PROTECTED RESERVE**
+
+`4ZrWmNWZtwH4BFD7tnPPBkFMdJ2ywaC5fUhqR2qkVefh`
+
+[View Protected Reserve Vault on Solana Explorer](https://explorer.solana.com/address/4ZrWmNWZtwH4BFD7tnPPBkFMdJ2ywaC5fUhqR2qkVefh)
+
+[View Protected Reserve Vault on Solscan](https://solscan.io/account/4ZrWmNWZtwH4BFD7tnPPBkFMdJ2ywaC5fUhqR2qkVefh)
+
+### Verified Funding Transactions
+
+| Transaction | Amount | Status |
+|-------------|--------|--------|
+| Initial Test Deposit | 11 TCOIN | Finalized |
+| Final Reserve Deposit | 399,999,989 TCOIN | Finalized |
+| Total Reserve Funding | 400,000,000 TCOIN | Completed |
+
+#### Transaction 1 — Initial Test Deposit
+
+- Amount: 11 TCOIN
+- Date: December 10, 2026
+- Time: 20:29:42 UTC
+- Solana Block: 479934253
+- Status: Success — Finalized
+
+Transaction signature:
+
+`2ZDjvPKLuS7SpN88hX58omHykJo8KHD99oR1xee8dXjCFXXAUtoXrsnef4HDdHsvFeFWmPzqXL3CQcK9sESjMBm`
+
+[View Initial Test Deposit on Solscan](https://solscan.io/tx/2ZDjvPKLuS7SpN88hX58omHykJo8KHD99oR1xee8dXjCFXXAUtoXrsnef4HDdHsvFeFWmPzqXL3CQcK9sESjMBm)
+
+#### Transaction 2 — Final Reserve Deposit
+
+- Amount: 399,999,989 TCOIN
+- Date: December 10, 2026
+- Time: 20:48:12 UTC
+- Solana Block: 479939411
+- Status: Success — Finalized
+
+Transaction signature:
+
+`54XPQHbwf1vKJ6dQchdWwPfwUJ1uusr8bBZ3LERoiqAn7Yct3JuyCMM4WeJ9Hmm5Pxcq1NHum33x4wiWQvhiVtEw`
+
+[View Final Reserve Deposit on Solscan](https://solscan.io/tx/54XPQHbwf1vKJ6dQchdWwPfwUJ1uusr8bBZ3LERoiqAn7Yct3JuyCMM4WeJ9Hmm5Pxcq1NHum33x4wiWQvhiVtEw)
+
+### Reserve Governance and Security
+
 The protected reserve is excluded from ordinary trading, routine liquidity funding, and routine business expenses. Exceptional use requires formal written company approval and documented justification.
 
-The reserve is currently protected through internal company governance. The designated TCOIN has not yet been segregated into a dedicated reserve wallet or subjected to an on-chain lock. The governance designation does not constitute a blockchain-enforced restriction or guarantee against future authorized policy amendments.
+The reserve is now segregated into a dedicated on-chain multisig vault, combining internal corporate governance with blockchain-based transaction approval controls.
 
-See [`docs/RESERVE_GOVERNANCE.md`](docs/RESERVE_GOVERNANCE.md) for the full governance statement and allocation structure.
+The reserve remains a corporate asset of SIEMEECHANG LLC.
+
+It is not burned, permanently locked, or irrevocably inaccessible. Authorized transactions and governance changes remain possible under applicable multisig controls and company policies.
+
+The configured approval threshold and transaction timelock provide additional security controls but do not constitute an absolute guarantee against unauthorized access, compromised signing keys, or future authorized governance changes.
+
+Reserve funding does not:
+
+- Change the fixed token supply.
+- Restore mint authority.
+- Establish a market price or market capitalization.
+- Create independent token ownership.
+- Constitute a public token sale.
+- Establish exchange listing or active trading.
+- Constitute a liquidity launch.
+- Guarantee financial returns or future token value.
+
+See [`docs/RESERVE_GOVERNANCE.md`](docs/RESERVE_GOVERNANCE.md) for the reserve governance statement and allocation structure.
+
+**400 MILLION TCOIN — RESERVED FOR THE FUTURE.**
+
+**WE CHOOSE THE ROAD TOGETHER.**
 
 ---
 
@@ -144,11 +247,13 @@ See [`docs/RESERVE_GOVERNANCE.md`](docs/RESERVE_GOVERNANCE.md) for the full gove
 - **Official TCOIN Website:** https://siemeechangtcoin.com
 - **Official TCOIN Information:** https://siemeechang.com/tcoin
 - **Official Blockchain Record:** https://explorer.solana.com/address/FXupYntPGnMfBo8icCpAmBPnoVCpH6MiPLJLTF36ABQ7
+- **Official Solscan Token Record:** https://solscan.io/token/FXupYntPGnMfBo8icCpAmBPnoVCpH6MiPLJLTF36ABQ7
+- **Protected Reserve Vault:** https://explorer.solana.com/address/4ZrWmNWZtwH4BFD7tnPPBkFMdJ2ywaC5fUhqR2qkVefh
 - **Official GitHub Repository:** https://github.com/siemeechang-tcoin/siemeechang-tcoin
 
 ---
 
-*The founder's independent blockchain journey began on January 31, 2025. The Devnet development project was established on September 26, 2026, followed by the official SIEMEECHANG TCOIN Mainnet deployment on November 5, 2026.*
+*The founder's independent blockchain journey began on January 31, 2025. The Devnet development project was established on September 26, 2026, followed by the official SIEMEECHANG TCOIN Mainnet deployment on November 5, 2026, and the successful funding of the 400,000,000 TCOIN protected company reserve on December 10, 2026.*
 
 **ONE HISTORY. ONE OFFICIAL COMPANY TOKEN. ONE FUTURE DIRECTION.**
 
